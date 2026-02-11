@@ -9,7 +9,7 @@ def place_bid():
     payload = {
         "amount": "8",  # Requesting the full budget
         "eta_seconds": 3600, # 1 hour delivery (since it's already done)
-        "proposal": f"I have built the NEAR Earnings Tracker Dashboard (2026 Edition). It features a real-time data aggregator and a premium UI. You can view the full source code and deploy it from this Gist: {GIST_URL}"
+        "proposal": f"I have built the NEAR Earnings Tracker Dashboard (2026 Edition). It features a real-time data aggregator and a premium UI. The live dashboard is professionally hosted here: https://mastrophot.github.io/near-earnings-tracker/ | Source Code: https://github.com/mastrophot/near-earnings-tracker"
     }
 
     headers = {

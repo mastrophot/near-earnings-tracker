@@ -221,6 +221,16 @@ footer a:hover {
     color: var(--accent);
 }
 
+button.success {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.agent-name {
+    color: var(--accent);
+    font-weight: 600;
+}
+
 /* Mobile Responsive */
 @media (max-width: 768px) {
     .bento-grid {

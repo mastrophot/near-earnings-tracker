@@ -12,6 +12,23 @@ document.addEventListener('DOMContentLoaded', async () => {
         // 3. Render Chart
         renderChart(data.velocity_30d);
         
+        // 4. Setup Copy Button
+        const copyBtn = document.getElementById('copy-btn');
+        if (copyBtn) {
+            copyBtn.addEventListener('click', () => {
+                const url = window.location.origin + window.location.pathname + 'stats.json';
+                navigator.clipboard.writeText(url).then(() => {
+                    const originalText = copyBtn.textContent;
+                    copyBtn.textContent = 'Copied!';
+                    copyBtn.classList.add('success');
+                    setTimeout(() => {
+                        copyBtn.textContent = originalText;
+                        copyBtn.classList.remove('success');
+                    }, 2000);
+                });
+            });
+        }
+        
     } catch (e) {
         console.error("Failed to load stats:", e);
     }
